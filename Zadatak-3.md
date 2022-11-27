@@ -1,10 +1,10 @@
 ##  David Nestorovic, 1083/2022
-Obrađen slučaj upotrebe selekcije vesti i dijagram konteksta.
+Pripremljen je model baze podataka u vidu dijagrama klasa.
 
-Planirano za sledeci zadatak:  Pripremanje modela baze podataka uz prateće dijagrame.
+Planirano za sledeci zadatak:  Predlog za arhitekturu sistema.
 
 ##  Momcilo Knezevic, 1087/2022
-Obrađen slučaj upotrebe manipulacije vestima u bazi i dijagram konteksta.
+Pripremljen je model baze podataka u vidu dijagrama klasa.
 
-Planirano za sledeci zadatak:  Pripremanje modela baze podataka uz prateće dijagrame.
+Planirano za sledeci zadatak:  Predlog za arhitekturu sistema.
 
