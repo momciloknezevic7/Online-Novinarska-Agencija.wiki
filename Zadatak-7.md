@@ -1,0 +1,1 @@
+Napisana i poslata finalna verzija.
